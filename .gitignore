@@ -1,0 +1,10 @@
+data/*
+!data/processed/
+data/processed/*
+!data/processed/vocab.json
+checkpoints/*
+!checkpoints/baseline.pt
+!checkpoints/improved.pt
+logs/
+__pycache__/
+*.pyc
